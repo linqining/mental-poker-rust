@@ -13,8 +13,8 @@ use std::iter::Iterator;
 use thiserror::Error;
 
 // Choose elliptic curve setting
-type Curve = starknet_curve::Projective;
-type Scalar = starknet_curve::Fr;
+type Curve = ark_bn254::G1Projective;
+type Scalar = ark_bn254::Fr;
 
 // Instantiate concrete type for our card protocol
 type CardProtocol = discrete_log_cards::DLCards<Curve>;
